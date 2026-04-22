@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <div class="container glass-panel">
+        <div class="header">
+            <h1>Guess the Number</h1>
+            <p>I'm thinking of a number between 1 and 100.</p>
+        </div>
+
+        <div class="game-area">
+            <div class="input-group">
+                <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100" autocomplete="off">
+                <button id="submitBtn" class="btn primary-btn">Guess</button>
+            </div>
+
+            <div class="status-container">
+                <div id="message" class="message hidden"></div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-label">Attempts</span>
+                    <span id="attempts" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <div class="controls hidden" id="restartContainer">
+                <button id="restartBtn" class="btn secondary-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Script for Success Animation -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
